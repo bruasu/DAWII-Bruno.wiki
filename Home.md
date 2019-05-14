@@ -6,6 +6,6 @@
 
 [lifting requirement](https://github.com/bruasu/DAWII-Bruno/wiki/lifting-requirement)
 
-[prototype](https://github.com/bruasu/DAWII-Bruno/blob/master/schedule/prototype%20PetShop.odp)
+[prototype]()
 
 [Color Project](https://github.com/bruasu/DAWII-Bruno/blob/master/schedule/color.txt)
