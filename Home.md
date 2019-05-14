@@ -4,7 +4,7 @@
 
 [schedule](https://github.com/bruasu/DAWII-Bruno/wiki/schedule)
 
-[lifting requirement](https://github.com/bruasu/DAWII-Bruno/blob/master/schedule/Levantamiento%20de%20Requisitos.ods)
+[lifting requirement](https://github.com/bruasu/DAWII-Bruno/wiki/lifting-requirement)
 
 [prototype](https://github.com/bruasu/DAWII-Bruno/blob/master/schedule/prototype%20PetShop.odp)
 
