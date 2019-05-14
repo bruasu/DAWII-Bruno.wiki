@@ -1,1 +1,1 @@
-Welcome to the DAWII-Bruno wiki!
+[Description the project](https://github.com/bruasu/DAWII-Bruno/wiki/Description-the-project)
