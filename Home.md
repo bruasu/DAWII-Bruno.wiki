@@ -2,7 +2,7 @@
 
 [Analysis of requirement](https://github.com/bruasu/DAWII-Bruno/wiki/Analysis-of-requirement)
 
-[schedule](https://github.com/bruasu/DAWII-Bruno/blob/master/schedule/Cronograma.ods)
+[schedule](https://github.com/bruasu/DAWII-Bruno/wiki/schedule)
 
 [lifting requirement](https://github.com/bruasu/DAWII-Bruno/blob/master/schedule/Levantamiento%20de%20Requisitos.ods)
 
