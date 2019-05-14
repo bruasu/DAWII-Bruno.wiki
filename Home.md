@@ -6,6 +6,6 @@
 
 [lifting requirement](https://github.com/bruasu/DAWII-Bruno/wiki/lifting-requirement)
 
-[prototype]()
+[prototype](https://github.com/bruasu/DAWII-Bruno/wiki/prototype)
 
-[Color Project](https://github.com/bruasu/DAWII-Bruno/blob/master/schedule/color.txt)
+[Color Project]()
